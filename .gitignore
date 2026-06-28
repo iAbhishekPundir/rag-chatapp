@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Misc
+.DS_Store
+*.log
+chroma_db/
